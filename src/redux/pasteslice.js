@@ -39,7 +39,9 @@ export const pasteSlice = createSlice({
         state.pastes = [] ;
         localStorage.removeItem("pastes");
 
-    },
+    },   
+
+    // changes
 
     removeFromPastes: (state, action) =>{
 
